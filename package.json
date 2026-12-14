@@ -1,6 +1,6 @@
 {
   "name": "phone-list-cleaner-br",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Client-side tool to clean Brazilian phone lists: E.164 (+55), dedupe, landline vs mobile. No data leaves the browser.",
   "main": "src/cleaner.js",
   "scripts": {

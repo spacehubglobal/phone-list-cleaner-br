@@ -37,6 +37,8 @@
         <input type="file" id="fileInput" accept=".csv,.txt" hidden />
       </label>
       <button id="downloadBtn" type="button" disabled>Baixar CSV Limpo</button>
+      <button id="copyBtn" type="button" disabled>Copiar CSV</button>
+      <button id="clearBtn" type="button">Limpar</button>
     </div>
 
     <div class="stats-grid" aria-live="polite">
@@ -47,9 +49,24 @@
     </div>
     <p class="breakdown" id="breakdown">0 duplicados • 0 inválidos</p>
 
-    <div class="preview-box" id="preview">A prévia do CSV higienizado aparecerá aqui...</div>
+    <div class="table-wrap">
+      <table class="result-table" aria-label="Prévia dos números higienizados">
+        <thead>
+          <tr><th>#</th><th>E.164</th><th>DDD</th><th>Tipo</th><th>Formatado</th></tr>
+        </thead>
+        <tbody id="resultBody"></tbody>
+      </table>
+      <p class="empty" id="emptyMsg">A prévia dos números higienizados aparecerá aqui...</p>
+    </div>
+    <p class="more" id="moreMsg" hidden></p>
 
-    <p class="breakdown" style="text-align:left;margin-top:14px">Precisa de <a href="https://www.numerovirtual.net/" target="_blank" rel="noopener" style="color:var(--accent)">números virtuais</a> para atender, discar ou validar sua base? Conheça o <a href="https://www.numerovirtual.net/" target="_blank" rel="noopener" style="color:var(--accent)">Número Virtual</a>.</p>
+    <aside class="cta">
+      <div class="cta-text">
+        <strong>Precisa de números virtuais?</strong>
+        <span>Atenda, disque e valide sua base com a Número Virtual.</span>
+      </div>
+      <a class="cta-btn" href="https://www.numerovirtual.net/" target="_blank" rel="noopener">Conhecer →</a>
+    </aside>
 
     <footer class="footer">
       <span>Open-source (MIT) • <a href="https://github.com/spacehubglobal/phone-list-cleaner-br" target="_blank" rel="noopener">GitHub Repo</a></span>

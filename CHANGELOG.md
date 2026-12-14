@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+- Result preview is now a readable table with colored Celular/Fixo tags.
+- New "Copiar CSV" and "Limpar" buttons.
+- More visible Número Virtual call-to-action banner.
+
 ## 1.0.0
 - Core logic extracted to `src/cleaner.js` (browser + Node, no dependencies).
 - Validation against the official list of Brazilian DDDs (not just `>= 11`).
