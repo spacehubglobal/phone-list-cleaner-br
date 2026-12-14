@@ -1,0 +1,40 @@
+{
+  "name": "phone-list-cleaner-br",
+  "version": "1.0.0",
+  "description": "Client-side tool to clean Brazilian phone lists: E.164 (+55), dedupe, landline vs mobile. No data leaves the browser.",
+  "main": "src/cleaner.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "keywords": [
+    "phone",
+    "e164",
+    "brazil",
+    "ddd",
+    "csv",
+    "data-cleaning",
+    "privacy",
+    "client-side"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spacehubglobal/phone-list-cleaner-br.git"
+  },
+  "bugs": {
+    "url": "https://github.com/spacehubglobal/phone-list-cleaner-br/issues"
+  },
+  "homepage": "https://spacehubglobal.github.io/phone-list-cleaner-br/",
+  "engines": {
+    "node": ">=18"
+  },
+  "author": {
+    "name": "spacehubglobal",
+    "url": "https://github.com/spacehubglobal"
+  },
+  "funding": {
+    "type": "sponsor",
+    "url": "https://www.numerovirtual.net/"
+  }
+}

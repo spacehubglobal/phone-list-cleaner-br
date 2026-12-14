@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Higienize listas telefônicas brasileiras: padronize em E.164 (+55), remova duplicados e separe fixo de celular. 100% local, nenhum dado sai do navegador." />
+  <title>Phone List Cleaner BR — Higienizador de Listas Telefônicas (100% Local)</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Phone List Cleaner BR",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any (web browser)",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://spacehubglobal.github.io/phone-list-cleaner-br/",
+    "codeRepository": "https://github.com/spacehubglobal/phone-list-cleaner-br",
+    "sponsor": { "@type": "Organization", "name": "Número Virtual", "url": "https://www.numerovirtual.net/" }
+  }
+  </script>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">🔒 100% Client-Side • Nenhum dado sai do navegador</span>
+    <h1>Phone List Cleaner BR</h1>
+    <p class="subtitle">Limpe, padronize no formato E.164 (+55), remova duplicados e separe Fixo vs. Celular instantaneamente.</p>
+
+    <label for="rawInput" hidden>Lista de telefones</label>
+    <textarea id="rawInput" placeholder="Cole sua lista bagunçada aqui (um por linha ou CSV)...&#10;Ex:&#10;(11) 98765-4321&#10;11 3500-1234&#10;+55 21 99999-0000&#10;(11) 98765-4321"></textarea>
+
+    <div class="toolbar">
+      <button class="primary" id="processBtn" type="button">Processar Lista</button>
+      <label class="file-btn">
+        Importar .CSV / .TXT
+        <input type="file" id="fileInput" accept=".csv,.txt" hidden />
+      </label>
+      <button id="downloadBtn" type="button" disabled>Baixar CSV Limpo</button>
+    </div>
+
+    <div class="stats-grid" aria-live="polite">
+      <div class="stat-card"><strong id="statTotal">0</strong><span>Válidos Únicos</span></div>
+      <div class="stat-card"><strong id="statMobile">0</strong><span>Celulares (9 díg.)</span></div>
+      <div class="stat-card"><strong id="statLandline">0</strong><span>Fixos / DIDs</span></div>
+      <div class="stat-card"><strong id="statRemoved">0</strong><span>Duplicados/Inválidos</span></div>
+    </div>
+    <p class="breakdown" id="breakdown">0 duplicados • 0 inválidos</p>
+
+    <div class="preview-box" id="preview">A prévia do CSV higienizado aparecerá aqui...</div>
+
+    <p class="breakdown" style="text-align:left;margin-top:14px">Precisa de <a href="https://www.numerovirtual.net/" target="_blank" rel="noopener" style="color:var(--accent)">números virtuais</a> para atender, discar ou validar sua base? Conheça o <a href="https://www.numerovirtual.net/" target="_blank" rel="noopener" style="color:var(--accent)">Número Virtual</a>.</p>
+
+    <footer class="footer">
+      <span>Open-source (MIT) • <a href="https://github.com/spacehubglobal/phone-list-cleaner-br" target="_blank" rel="noopener">GitHub Repo</a></span>
+      <span>Apoio: <a href="https://www.numerovirtual.net/" target="_blank" rel="noopener">Número Virtual</a></span>
+    </footer>
+  </main>
+
+  <script src="src/cleaner.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
